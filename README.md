@@ -1,6 +1,6 @@
-# sinuca-cam
+# Chalk
 
-Transforma uma mesa de sinuca de casa em transmissão ao vivo: campeonatos, placar na TV, chances a cada bola, ranking entre amigos e, com uma câmera no teto, marcação automática.
+O Chalk transforma uma mesa de sinuca de casa em transmissão ao vivo: campeonatos, placar na TV, chances a cada bola, ranking entre amigos e, com uma câmera no teto, marcação automática.
 
 Projeto de portfólio de Rafael e Taly. **Fase atual: planejamento.** Ainda não há código, só a documentação.
 

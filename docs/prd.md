@@ -1,10 +1,10 @@
-# PRD da plataforma de sinuca
+# PRD do Chalk
 
 Escrito em 27 de dezembro de 2026. As features estão em [historias.md](historias.md) e o desenho técnico em [arquitetura.md](arquitetura.md).
 
 ## Visão
 
-A plataforma transforma uma mesa de sinuca de casa em transmissão ao vivo: placar na TV, chances a cada bola, ranking entre amigos e, com a câmera, marcação automática.
+O Chalk transforma uma mesa de sinuca de casa em transmissão ao vivo: placar na TV, chances a cada bola, ranking entre amigos e, com a câmera, marcação automática.
 
 Hoje o campeonato entre amigos vive no papel ou no grupo do WhatsApp. O placar se perde, ninguém sabe quem está melhor e a graça acaba junto com o jogo. O primeiro campeonato na chácara, com cinco jogadores e marcação pelo celular, já testou o placar, as chances e as cartinhas.
 
@@ -41,4 +41,4 @@ O maior risco é a câmera confundir bolas ou perder a bola que caiu. Por isso H
 - [ ] Qual é a regra oficial da casa para bola 8 na saída, falta e definição de lisas e listradas?
 - [ ] O terceiro modo de visibilidade é o Competitivo, em que todos só veem a chance depois da tacada?
 - [ ] Como comparar no ranking geral grupos que nunca jogaram entre si?
-- [ ] Quem faz o quê entre os dois, e qual é o nome do projeto?
+- [ ] Quem faz o quê entre os dois?

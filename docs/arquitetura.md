@@ -1,4 +1,4 @@
-# Arquitetura
+# Arquitetura do Chalk
 
 Tudo que é organização mora na nuvem. Na chácara fica só o que precisa estar perto da mesa: câmera, nó de visão e TV.
 
